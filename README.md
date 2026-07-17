@@ -1,7 +1,3 @@
-# PyTorch 图像分类学习项目
-
-基于 [PyTorch 60分钟入门教程](https://docs.pytorch.ac.cn/tutorials/beginner/deep_learning_60min_blitz.html) 的渐进式学习项目，从 Tensor 基础到 CNN 训练，最终实现对 CIFAR10 图像数据集的分类。
-
 ## 环境要求
 
 - Python 3.12+
