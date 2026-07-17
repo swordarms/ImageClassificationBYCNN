@@ -1,0 +1,4 @@
+cd "e:/AI/PyTorch" && python -m venv venv 2>&1
+cd "e:/AI/PyTorch" && ./venv/Scripts/pip.exe install torch torchvision matplotlib --index-url https://download.pytorch.org/whl/cu126 2>&1
+cd "e:/AI/PyTorch" && ./venv/Scripts/pip.exe install torch torchvision --index-url https://download.pytorch.org/whl/cu126 2>&1
+cd "e:/AI/PyTorch" && ./venv/Scripts/pip.exe install torch torchvision --index-url https://download.pytorch.org/whl/cu126 --force-reinstall --no-deps 2>&1
